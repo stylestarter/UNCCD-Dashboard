@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 40 160 120" width="240" height="180" role="img" aria-label="GeoGuard logo">
+  <defs>
+    <linearGradient id="gd" gradientUnits="userSpaceOnUse" x1="38" y1="60" x2="118" y2="140"><stop offset="0" stop-color="#18844C"/><stop offset="1" stop-color="#0B5233"/></linearGradient>
+    <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="82" y1="60" x2="162" y2="140"><stop offset="0" stop-color="#55CC66"/><stop offset="1" stop-color="#2BA845"/></linearGradient>
+  </defs>
+  <path d="M 148.8 70.3 A 40 40 0 1 0 162.0 100.0 L 130.0 100.0" fill="none" stroke="url(#gl)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 104.8 70.3 A 40 40 0 1 0 118.0 100.0 L 86.0 100.0" fill="none" stroke="url(#gd)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 119.7 139.9 A 40 40 0 0 1 86.2 117.9" fill="none" stroke="url(#gl)" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>
